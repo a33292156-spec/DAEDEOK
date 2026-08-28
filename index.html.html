@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>대덕교회 | 안성 대덕면 대한예수교장로회 합동</title>
+  <meta name="description" content="경기도 안성시 대덕면 배꽃길 80에 위치한 대한예수교장로회 합동 대덕교회입니다. 예배시간, 말씀, 새가족 안내, 주보와 오시는 길을 확인하세요." />
+  <meta name="theme-color" content="#f7fbff" />
+  <meta property="og:title" content="대덕교회" />
+  <meta property="og:description" content="하나님을 하나님 되게 하는 교회 — 대덕교회 예배와 말씀, 새가족 안내" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Church",
+    "name":"대덕교회",
+    "address":{
+      "@type":"PostalAddress",
+      "postalCode":"17543",
+      "addressRegion":"경기도",
+      "addressLocality":"안성시",
+      "streetAddress":"대덕면 배꽃길 80",
+      "addressCountry":"KR"
+    },
+    "telephone":"031-675-1533"
+  }
+  </script>
+  <style>
+    :root{
+      --ink:#24323d; --muted:#6f7f8a; --line:#e7edf2; --white:#fff;
+      --sky:#eaf7ff; --blue:#caebff; --mint:#daf6ee; --lav:#eee8ff;
+      --pink:#ffe8f0; --cream:#fff6d9; --apricot:#ffeadf;
+      --accent:#5b80a7; --accent2:#8e77b5; --max:1180px;
+      --shadow:0 12px 35px rgba(71,96,116,.10);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Pretendard,"Noto Sans KR",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    button,input{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
+    .eyebrow{font-size:.84rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#738da4}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(2.6rem,6vw,5.6rem);line-height:1.06;letter-spacing:-.055em;margin-bottom:24px}
+    .hero-nowrap{white-space:nowrap;display:inline-block;font-size:.78em}
+    h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;letter-spacing:-.04em;margin-bottom:18px}
+    h3{font-size:1.22rem;letter-spacing:-.02em}
+    .section{padding:94px 0}
+    .section-head{max-width:680px;margin-bottom:38px}
+    .soft{background:linear-gradient(135deg,#fff 0%,#f8fbff 46%,#fff9f3 100%)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 19px;border-radius:999px;border:1px solid #dce6ee;background:white;font-weight:800;cursor:pointer;transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+    .btn.primary{background:#273e51;color:white;border-color:#273e51}
+    .btn.pastel{background:var(--sky);border-color:#cbe8fa}
+    header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(223,232,239,.85)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-size:1.28rem;font-weight:900}
+    .brand-logo{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
+    .mark{width:38px;height:38px;border-radius:14px;background:linear-gradient(145deg,var(--blue),var(--lav));display:grid;place-items:center}
+    .mark:before{content:"✦";font-size:18px;color:#526d85}
+    nav{display:flex;gap:22px;align-items:center;font-size:.95rem;font-weight:750}
+    .hamb{display:none;background:none;border:0;font-size:1.5rem;padding:8px}
+    .hero{overflow:hidden;padding:72px 0 48px;background:
+      radial-gradient(circle at 15% 18%,rgba(203,236,255,.75),transparent 34%),
+      radial-gradient(circle at 86% 30%,rgba(239,232,255,.8),transparent 30%),
+      linear-gradient(#fff,#fffdf8)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+    .verse{display:inline-flex;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid #e7eef4;font-weight:800;color:#60788d;margin-bottom:20px}
+    .hero p{font-size:1.08rem;color:#61727e;max-width:620px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+    .visual{min-height:470px;position:relative;border-radius:40px;background:linear-gradient(145deg,var(--sky),var(--lav) 55%,var(--apricot));box-shadow:var(--shadow);overflow:hidden}
+    .hero-photo{background:#eef4f7}
+    .hero-photo>img{width:100%;height:100%;min-height:470px;object-fit:cover}
+    .hero-photo:before,.hero-photo:after{display:none}
+    .hero-photo-overlay{position:absolute;inset:auto 24px 24px 24px;padding:22px 24px;border-radius:24px;background:linear-gradient(90deg,rgba(255,255,255,.92),rgba(255,255,255,.72));backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(32,49,61,.10)}
+    .hero-photo-overlay strong{display:block;font-size:1.3rem;letter-spacing:-.03em}
+    .hero-photo-overlay span{display:block;color:#62798c;font-size:.9rem;margin-top:3px}
+    .hero-logo{width:58px;height:58px;object-fit:contain;margin-bottom:8px}
+
+    .visual:before,.visual:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.62)}
+    .visual:before{width:240px;height:240px;right:-60px;top:-45px}.visual:after{width:170px;height:170px;left:-45px;bottom:-30px}
+    .church-art{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:40px}
+    .cross{font-size:8rem;line-height:1;color:rgba(54,81,103,.16);margin-bottom:-22px}
+    .church-art strong{font-size:2rem;letter-spacing:-.04em}
+    .church-art span{display:block;color:#658095;margin-top:8px}
+    .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+    .quick a{padding:20px;border-radius:24px;background:#fff;border:1px solid #e8eef3;font-weight:800;box-shadow:0 8px 24px rgba(64,88,104,.06)}
+    .quick small{display:block;color:var(--muted);font-weight:500;margin-top:4px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .pastor-profile{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:center;margin-top:26px;padding:30px;border-radius:30px;background:linear-gradient(135deg,#fff,var(--sky));border:1px solid var(--line)}
+    .pastor-photo-wrap{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);background:#eef3f6}
+    .pastor-photo-wrap img{width:100%;aspect-ratio:4/5;object-fit:cover}
+    .pastor-profile blockquote{margin:18px 0 0;padding:18px 20px;border-left:4px solid #b8dff2;background:rgba(255,255,255,.72);border-radius:0 18px 18px 0;color:#526775}
+
+    .card{padding:28px;border:1px solid var(--line);border-radius:28px;background:#fff;box-shadow:0 8px 24px rgba(70,95,112,.05)}
+    .card.blue{background:var(--sky)}.card.mint{background:var(--mint)}.card.lav{background:var(--lav)}
+    .card.pink{background:var(--pink)}.card.cream{background:var(--cream)}.card.apricot{background:var(--apricot)}
+    .worship-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .worship{padding:24px;border-radius:24px;background:white;border:1px solid var(--line)}
+    .worship b{font-size:1.05rem}.worship time{display:block;font-size:1.65rem;font-weight:900;margin:7px 0 2px}
+    .message{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:stretch}
+    .message .datebox{border-radius:30px;padding:36px;background:linear-gradient(145deg,var(--lav),var(--pink));display:flex;flex-direction:column;justify-content:flex-end;min-height:290px}
+    .message .datebox .day{font-size:4rem;font-weight:900;line-height:1}
+    .message .sermon{padding:34px;border:1px solid var(--line);border-radius:30px;background:white}
+    .sermon-title{font-size:clamp(2rem,4vw,3.4rem);font-weight:900;letter-spacing:-.05em;margin:10px 0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:24px}
+    .step{padding:22px;border-radius:22px;border:1px solid var(--line);background:#fff}
+    .step span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sky);font-weight:900;margin-bottom:10px}
+    .bulletin-layout{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .bulletin-card{border:1px solid var(--line);border-radius:28px;overflow:hidden;background:white;box-shadow:var(--shadow)}
+    .bulletin-card img{aspect-ratio:1.38/1;object-fit:cover;cursor:zoom-in}
+    .bulletin-card .meta{padding:20px 22px}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .admin{margin-top:28px;padding:24px;border:1px dashed #bed1df;border-radius:24px;background:#fbfdff}
+    .admin-login-box{max-width:560px;margin-top:18px;padding:24px;border-radius:22px;background:#fff;border:1px solid var(--line)}
+    .admin-login-box h3{margin-bottom:8px}
+    .admin-login-box .login-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
+    .admin-login-box .login-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .admin-panel{display:none;margin-top:18px;padding:24px;border-radius:22px;background:#fff;border:1px solid var(--line)}
+    .admin-panel.open{display:block}
+    .admin-status{margin-top:12px;color:var(--muted)}
+    .admin-user{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:16px;background:var(--sky);margin-bottom:18px}
+    .admin-user small{color:var(--muted)}
+
+    .form-row{display:grid;grid-template-columns:1fr 1.2fr;gap:12px}
+    input{width:100%;border:1px solid #dbe5ec;border-radius:14px;padding:12px 14px;background:#fff}
+    .location{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+    .map-fallback{min-height:330px;border-radius:32px;padding:34px;background:
+      linear-gradient(45deg,rgba(255,255,255,.8),rgba(255,255,255,.38)),
+      repeating-linear-gradient(0deg,#e8f2f5 0 1px,transparent 1px 42px),
+      repeating-linear-gradient(90deg,#e8f2f5 0 1px,transparent 1px 42px),
+      linear-gradient(145deg,var(--mint),var(--sky));display:flex;align-items:center;justify-content:center;text-align:center}
+    .pin{font-size:3rem}
+    footer{padding:38px 0;background:#f5f8fa;border-top:1px solid #e8eef2;color:#6b7b86}
+    .modal{position:fixed;inset:0;background:rgba(20,28,34,.88);z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+    .modal.open{display:flex}.modal img{max-width:min(1100px,95vw);max-height:90vh;border-radius:18px}.modal button{position:absolute;right:22px;top:20px;color:white;background:none;border:0;font-size:2rem}
+    @media(max-width:900px){
+      nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}.hamb{display:block}.hero-grid,.message,.location{grid-template-columns:1fr}.visual{min-height:350px}.hero-photo>img{min-height:350px}
+      .quick{grid-template-columns:1fr 1fr}.cards,.worship-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.pastor-profile{grid-template-columns:1fr}
+    }
+    @media(max-width:620px){
+      .hero-nowrap{font-size:.62em}
+      .wrap{width:min(100% - 24px,var(--max))}.section{padding:70px 0}.hero{padding-top:48px}
+      .quick,.cards,.worship-grid,.steps,.bulletin-layout,.form-row{grid-template-columns:1fr}
+      .visual{border-radius:28px}.gallery{grid-template-columns:1fr}
+      .nav{height:68px}nav{top:68px}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><img class="brand-logo" src="https://i.ifh.cc/p4hVNn.png" alt="대덕교회 로고"><span>대덕교회</span></a>
+    <nav id="nav">
+      <a href="#about">교회소개</a><a href="#worship">예배안내</a><a href="#word">말씀</a>
+      <a href="#vision">교회비전</a><a href="#new">새가족</a><a href="#ministry">선교·사역</a>
+      <a href="#bulletin">주보</a><a href="#location">오시는 길</a>
+    </nav>
+    <button class="hamb" id="hamb" aria-label="메뉴 열기">☰</button>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="verse">대덕교회 비전</div>
+        <h1>하나님을<br><span class="hero-nowrap">하나님 되게 하는 교회</span></h1>
+        <p>대덕교회는 하나님 중심, 성경 중심, 교회 중심의 신앙생활을 소중히 여기며 예배와 말씀 안에서 함께 자라가는 공동체입니다.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#worship">예배시간 보기</a>
+          <a class="btn pastel" href="#new">처음 오셨나요?</a>
+          <a class="btn" href="#location">오시는 길</a>
+        </div>
+      </div>
+      <div class="visual hero-photo" aria-label="대덕교회 대문 사진">
+        <img src="https://i.ifh.cc/kfbdZ3.jpg" alt="대덕교회 대문 사진">
+        <div class="hero-photo-overlay">
+          <img src="https://i.ifh.cc/p4hVNn.png" alt="대덕교회 로고" class="hero-logo">
+          <strong>대한예수교장로회 대덕교회</strong>
+          <span>DAEDEOK PRESBYTERIAN CHURCH</span>
+        </div>
+      </div>
+    </div>
+    <div class="quick">
+      <a href="#worship">주일예배<small>주일 오전 11:00</small></a>
+      <a href="#word">이번 주 말씀<small>디모데후서 1:1–8</small></a>
+      <a href="#bulletin">이번 주 주보<small>2026.08.23</small></a>
+      <a href="#location">교회 위치<small>안성시 대덕면 배꽃길 80</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="vision">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Our Vision</div><p>예배의 중심을 하나님께 두고, 말씀에 뿌리내리며, 삶의 자리에서 복음을 살아내는 공동체를 지향합니다.</p></div>
+    <div class="cards">
+      <article class="card blue"><h3>하나님 중심</h3><p>우리의 기쁨과 선택과 삶의 중심을 하나님께 두고, 하나님을 가장 가까이하는 믿음으로 살아갑니다.</p></article>
+      <article class="card mint"><h3>성경 중심</h3><p>성경을 읽고 배우고 순종하며, 말씀으로 생각하고 말씀으로 삶의 방향을 세웁니다.</p></article>
+      <article class="card lav"><h3>교회 중심</h3><p>예배와 교제, 봉사와 선교를 통해 한 몸 된 공동체로 함께 세워져 갑니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="about">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">About</div><h2>안성 대덕면에서 함께 예배하는 교회</h2></div>
+    <div class="cards">
+      <article class="card"><h3>교회</h3><p><b>대덕교회</b><br>대한예수교장로회 합동 · 남수원노회<br>우편번호 17543</p></article>
+      <article class="card cream"><h3>담임목사</h3><p><b>최찬용 목사</b><br>말씀과 기도로 교회를 섬기며 성도들과 함께 복음의 길을 걸어갑니다.</p></article>
+      <article class="card"><h3>연락처</h3><p>목양실 031-675-4210<br>사무실 031-675-1533<br>HP 010-5412-0631</p></article>
+    </div>
+    <div class="pastor-profile">
+      <div class="pastor-photo-wrap">
+        <img src="https://i.ifh.cc/tdMjZW.jpg" alt="대덕교회 최찬용 담임목사">
+      </div>
+      <div>
+        <div class="eyebrow">Senior Pastor</div>
+        <h2 style="margin-bottom:10px">최찬용 담임목사</h2>
+        <p>대덕교회는 하나님께 더 가까이 나아가며, 말씀과 예배를 중심으로 성도 한 사람 한 사람이 믿음 안에서 든든히 세워지는 교회를 꿈꿉니다.</p>
+        <blockquote>“하나님을 하나님 되게 하는 교회, 말씀으로 삶을 세우고 사랑으로 이웃을 섬기는 공동체가 되겠습니다.”</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="worship">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Worship</div><h2>예배시간 안내</h2><p>처음 방문하셔도 어렵지 않습니다. 편안한 마음으로 예배에 함께해 주세요.</p></div>
+    <div class="worship-grid">
+      <div class="worship"><b>주일낮예배</b><time>오전 11:00</time><span>주일</span></div>
+      <div class="worship"><b>찬양예배</b><time>오후 1:30</time><span>주일</span></div>
+      <div class="worship"><b>수요기도회</b><time>오후 7:30</time><span>수요일</span></div>
+      <div class="worship"><b>새벽기도회</b><time>오전 5:00</time><span>매일</span></div>
+      <div class="worship"><b>유초등부</b><time>오전 11:00</time><span>주일</span></div>
+      <div class="worship"><b>학생회 · 청년회</b><time>오후 1:00 · 2:00</time><span>주일</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="word">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">This Week's Word</div><h2>이번 주 말씀</h2></div>
+    <div class="message">
+      <div class="datebox"><div class="eyebrow">2026 AUG</div><div class="day">23</div><div>주일예배</div></div>
+      <article class="sermon">
+        <div class="eyebrow">디모데후서 1:1–8</div>
+        <div class="sermon-title">록펠러의 결단</div>
+        <p>“하나님의 뜻으로 말미암아 그리스도 예수 안에 있는 생명의 약속대로 그리스도 예수의 사도 된 바울은…”</p>
+        <b>설교 · 최찬용 목사</b>
+        <div style="margin-top:22px"><a class="btn primary" href="https://www.youtube.com/watch?v=Z1clSTubM2w" target="_blank" rel="noopener noreferrer">설교영상 보기</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="new">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Welcome</div><h2>처음 오셨나요?</h2><p>대덕교회는 주 앞에 나와 예배하는 모든 분을 주님의 이름으로 환영합니다. 교회를 처음 찾는 분도 부담 없이 오실 수 있습니다.</p></div>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>방문</h3><p>경기도 안성시 대덕면 배꽃길 80으로 오세요.</p></div>
+      <div class="step"><span>2</span><h3>예배</h3><p>주일 오전 11시 예배에 편안히 참여하실 수 있습니다.</p></div>
+      <div class="step"><span>3</span><h3>안내</h3><p>필요한 안내가 있으면 교역자와 봉사자에게 말씀해 주세요.</p></div>
+      <div class="step"><span>4</span><h3>공동체 연결</h3><p>연령과 상황에 맞는 교육부서와 교제 모임을 안내해 드립니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="ministry">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Ministry</div><h2>함께 섬기고 함께 세워집니다</h2><p>주보에 기록된 교회학교와 봉사, 구역예배를 중심으로 세대와 지역을 섬깁니다.</p></div>
+    <div class="cards">
+      <article class="card pink"><h3>다음세대</h3><p>유초등부, 학생회, 청년회가 말씀과 예배 안에서 믿음의 다음 세대로 자라갑니다.</p></article>
+      <article class="card apricot"><h3>구역 공동체</h3><p>구역예배와 성도의 교제를 통해 서로 돌아보고 함께 기도하는 교회가 됩니다.</p></article>
+      <article class="card mint"><h3>봉사와 섬김</h3><p>예배와 안내, 찬양과 교회학교의 다양한 봉사를 통해 기쁨으로 교회를 세웁니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="bulletin">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Bulletin</div><h2>주보</h2><p>최근 주보를 이미지로 바로 확인할 수 있습니다. 이미지를 누르면 크게 볼 수 있습니다.</p></div>
+    <div id="bulletinList" class="bulletin-layout">
+      <article class="bulletin-card">
+        <div class="gallery">
+          <img src="assets/bulletin-2026-08-23-front.png" alt="2026년 8월 23일 대덕교회 주보 앞면" data-zoom>
+          <img src="assets/bulletin-2026-08-23-back.png" alt="2026년 8월 23일 대덕교회 주보 예배순서와 진리의 샘" data-zoom>
+        </div>
+        <div class="meta"><b>2026년 8월 23일 주보</b><div style="color:var(--muted)">제54권 34호</div></div>
+      </article>
+    </div>
+
+    <div class="admin">
+      <button class="btn primary" id="showAdminLogin" type="button">관리자 주보 등록</button>
+
+      <div class="admin-login-box" id="adminLoginBox" hidden>
+        <h3>관리자 로그인</h3>
+        <p style="color:var(--muted)">Supabase Auth에 등록된 관리자 이메일과 비밀번호로 로그인해야 주보 업로드 화면이 열립니다.</p>
+        <div class="login-grid">
+          <input id="adminEmail" type="email" autocomplete="username" placeholder="관리자 이메일" aria-label="관리자 이메일">
+          <input id="adminPassword" type="password" autocomplete="current-password" placeholder="비밀번호" aria-label="관리자 비밀번호">
+        </div>
+        <div class="login-actions">
+          <button class="btn primary" id="adminLoginBtn" type="button">로그인</button>
+          <button class="btn" id="cancelLoginBtn" type="button">취소</button>
+        </div>
+        <p class="admin-status" id="loginStatus"></p>
+      </div>
+
+      <div class="admin-panel" id="adminPanel">
+        <div class="admin-user">
+          <div>
+            <b>관리자 로그인됨</b><br>
+            <small id="adminUserEmail"></small>
+          </div>
+          <button class="btn" id="adminLogoutBtn" type="button">로그아웃</button>
+        </div>
+
+        <h3>주보 이미지 등록</h3>
+        <p style="color:var(--muted)">JPG · JPEG · PNG · WEBP 이미지를 한 번에 최대 4장까지 등록할 수 있습니다. 등록한 주보는 모든 방문자에게 최신 날짜순으로 표시됩니다.</p>
+        <div class="form-row">
+          <input id="bDate" type="date" aria-label="주보 날짜">
+          <input id="bTitle" type="text" placeholder="예: 2026년 8월 30일 주보" aria-label="주보 제목">
+        </div>
+        <div style="margin-top:12px">
+          <input id="bFiles" type="file" multiple accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp">
+        </div>
+        <div style="margin-top:12px">
+          <button class="btn primary" id="uploadBtn" type="button">주보 등록</button>
+        </div>
+        <p id="uploadStatus" class="admin-status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="location">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Location</div><h2>오시는 길</h2></div>
+    <div class="location">
+      <div class="map-fallback">
+        <div><div class="pin">📍</div><h3>대덕교회</h3><p>경기도 안성시 대덕면 배꽃길 80</p></div>
+      </div>
+      <div class="card">
+        <h3>주소</h3><p>17543<br><b>경기도 안성시 대덕면 배꽃길 80</b></p>
+        <h3>문의</h3><p>목양실 031-675-4210<br>사무실 031-675-1533<br>HP 010-5412-0631</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <a class="btn primary" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C%20%EB%8C%80%EB%8D%95%EB%A9%B4%20%EB%B0%B0%EA%BD%83%EA%B8%B8%2080">네이버지도에서 보기</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C%20%EB%8C%80%EB%8D%95%EB%A9%B4%20%EB%B0%B0%EA%BD%83%EA%B8%B8%2080">카카오맵에서 보기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>대한예수교장로회 대덕교회</b><br>
+    경기도 안성시 대덕면 배꽃길 80 · 사무실 031-675-1533<br>
+    <small>© 2026 DAEDEOK CHURCH. All rights reserved.</small>
+  </div>
+</footer>
+
+<div class="modal" id="imgModal" role="dialog" aria-modal="true" aria-label="주보 이미지 크게 보기">
+  <button id="closeModal" aria-label="닫기">×</button><img id="modalImg" alt="">
+</div>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const $ = s => document.querySelector(s);
+const nav = $('#nav');
+$('#hamb').addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+const modal=$('#imgModal'), modalImg=$('#modalImg');
+function bindZoom(root=document){
+  root.querySelectorAll('[data-zoom]').forEach(img=>{
+    img.onclick=()=>{modalImg.src=img.src;modalImg.alt=img.alt;modal.classList.add('open')}
+  });
+}
+bindZoom();
+$('#closeModal').onclick=()=>modal.classList.remove('open');
+modal.onclick=e=>{if(e.target===modal) modal.classList.remove('open')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape') modal.classList.remove('open')});
+
+const cfg=window.DAEDEOK_CONFIG||{};
+const ready=cfg.supabaseUrl && cfg.supabaseAnonKey;
+const client=ready ? supabase.createClient(cfg.supabaseUrl,cfg.supabaseAnonKey) : null;
+
+async function loadBulletins(){
+  if(!client) return;
+  const {data,error}=await client.from('bulletins').select('*').order('bulletin_date',{ascending:false});
+  if(error||!data||!data.length) return;
+  const list=$('#bulletinList');
+  list.innerHTML='';
+  data.forEach(item=>{
+    const article=document.createElement('article');
+    article.className='bulletin-card';
+    const gallery=document.createElement('div'); gallery.className='gallery';
+    (item.image_urls||[]).forEach((url,i)=>{
+      const img=document.createElement('img');
+      img.src=url;
+      img.alt=`${item.title} ${i+1}면`;
+      img.dataset.zoom='';
+      gallery.appendChild(img);
+    });
+    const meta=document.createElement('div');
+    meta.className='meta';
+    meta.innerHTML=`<b>${escapeHtml(item.title)}</b><div style="color:var(--muted)">${item.bulletin_date||''}</div>`;
+    article.append(gallery,meta);
+    list.appendChild(article);
+  });
+  bindZoom(list);
+}
+
+function escapeHtml(s=''){
+  return s.replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));
+}
+
+const showAdminLogin = $('#showAdminLogin');
+const adminLoginBox = $('#adminLoginBox');
+const adminPanel = $('#adminPanel');
+const loginStatus = $('#loginStatus');
+const uploadStatus = $('#uploadStatus');
+
+showAdminLogin.addEventListener('click',()=>{
+  if(!client){
+    adminLoginBox.hidden=false;
+    loginStatus.textContent='먼저 config.js에 Supabase URL과 anon key를 입력해 주세요.';
+    return;
+  }
+  adminLoginBox.hidden=false;
+  $('#adminEmail').focus();
+});
+
+$('#cancelLoginBtn').addEventListener('click',()=>{
+  adminLoginBox.hidden=true;
+  loginStatus.textContent='';
+});
+
+async function refreshAdminState(){
+  if(!client) return;
+  const {data:{session}}=await client.auth.getSession();
+  if(session?.user){
+    adminLoginBox.hidden=true;
+    adminPanel.classList.add('open');
+    $('#adminUserEmail').textContent=session.user.email||'관리자';
+    showAdminLogin.style.display='none';
+  }else{
+    adminPanel.classList.remove('open');
+    showAdminLogin.style.display='';
+    $('#adminUserEmail').textContent='';
+  }
+}
+
+$('#adminLoginBtn').addEventListener('click',async()=>{
+  if(!client){
+    loginStatus.textContent='Supabase 연결 정보가 없습니다.';
+    return;
+  }
+  const email=$('#adminEmail').value.trim();
+  const password=$('#adminPassword').value;
+  if(!email||!password){
+    loginStatus.textContent='관리자 이메일과 비밀번호를 입력해 주세요.';
+    return;
+  }
+  loginStatus.textContent='로그인 중입니다…';
+  const {error}=await client.auth.signInWithPassword({email,password});
+  if(error){
+    loginStatus.textContent='로그인 실패: 이메일 또는 비밀번호를 확인해 주세요.';
+    return;
+  }
+  $('#adminPassword').value='';
+  loginStatus.textContent='';
+  await refreshAdminState();
+});
+
+$('#adminLogoutBtn').addEventListener('click',async()=>{
+  if(!client) return;
+  await client.auth.signOut();
+  await refreshAdminState();
+});
+
+if(client){
+  client.auth.onAuthStateChange(()=>refreshAdminState());
+}
+
+$('#uploadBtn').addEventListener('click',async()=>{
+  if(!client){
+    uploadStatus.textContent='Supabase 연결 정보가 없습니다.';
+    return;
+  }
+
+  const {data:{session}}=await client.auth.getSession();
+  if(!session?.user){
+    uploadStatus.textContent='관리자 로그인이 필요합니다.';
+    await refreshAdminState();
+    return;
+  }
+
+  const date=$('#bDate').value;
+  const title=$('#bTitle').value.trim();
+  const files=[...$('#bFiles').files];
+
+  if(!date||!title||!files.length){
+    uploadStatus.textContent='날짜, 제목, 이미지를 모두 입력해 주세요.';
+    return;
+  }
+  if(files.length>4){
+    uploadStatus.textContent='한 주보당 이미지는 최대 4장까지 등록할 수 있습니다.';
+    return;
+  }
+
+  const allowed=['image/jpeg','image/png','image/webp'];
+  if(files.some(f=>!allowed.includes(f.type))){
+    uploadStatus.textContent='JPG · JPEG · PNG · WEBP 이미지만 등록할 수 있습니다.';
+    return;
+  }
+
+  uploadStatus.textContent='업로드 중입니다…';
+
+  try{
+    const urls=[];
+    for(let i=0;i<files.length;i++){
+      const f=files[i];
+      const ext=(f.name.split('.').pop()||'jpg').toLowerCase();
+      const safeName=`${Date.now()}-${i}.${ext}`;
+      const path=`${session.user.id}/${date}/${safeName}`;
+
+      const {error}=await client.storage
+        .from(cfg.bulletinBucket||'bulletins')
+        .upload(path,f,{upsert:false});
+
+      if(error) throw error;
+
+      const {data}=client.storage
+        .from(cfg.bulletinBucket||'bulletins')
+        .getPublicUrl(path);
+
+      urls.push(data.publicUrl);
+    }
+
+    const {error}=await client
+      .from('bulletins')
+      .insert({
+        bulletin_date:date,
+        title,
+        image_urls:urls,
+        created_by:session.user.id
+      });
+
+    if(error) throw error;
+
+    uploadStatus.textContent='주보가 등록되었습니다.';
+    $('#bFiles').value='';
+    $('#bTitle').value='';
+    await loadBulletins();
+  }catch(err){
+    uploadStatus.textContent='업로드 실패: '+(err.message||err);
+  }
+});
+
+loadBulletins();
+refreshAdminState();
+  }catch(err){status.textContent='업로드 실패: '+(err.message||err)}
+});
+loadBulletins();
+</script>
+</body>
+</html>
